@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7fb" />
+    <meta name="description" content="A calm, organized medical study and board-review companion." />
+    <title>Medora — Medical Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Medora home">
+          <span class="brand-mark">m<span>+</span></span>
+          <span class="brand-name">medora<small>YOUR MED REVIEW SPACE</small></span>
+        </a>
+        <div class="sidebar-label">STUDY SPACE</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-view="overview"><span class="nav-icon">⌂</span> Overview</button>
+          <button class="nav-link" data-view="topics"><span class="nav-icon">▤</span> Topic library <span class="nav-count">72</span></button>
+          <button class="nav-link" data-view="quizzes"><span class="nav-icon">✓</span> Quiz room</button>
+          <button class="nav-link" data-view="ple"><span class="nav-icon">PL</span> PLE review</button>
+          <button class="nav-link" data-view="trends"><span class="nav-icon">◷</span> Board focus</button>
+          <button class="nav-link" data-view="games"><span class="nav-icon">✳</span> Study games</button>
+        </nav>
+        <div class="sidebar-label tools-label">YOUR TOOLS</div>
+        <button class="nav-link" data-view="tutor"><span class="nav-icon">✧</span> AI study buddy</button>
+        <div class="sidebar-spacer"></div>
+        <div class="streak-card">
+          <div class="streak-icon">✦</div>
+          <div><strong>Small steps add up.</strong><p>Consistency beats cramming. You’ve got this.</p></div>
+        </div>
+        <div class="profile">
+          <div class="avatar">M</div>
+          <div class="profile-copy"><strong>Med student</strong><span>Future physician</span></div>
+          <span class="profile-dots">···</span>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumb"><span>Study space</span><span class="crumb-slash">/</span><strong id="crumb-current">Overview</strong></div>
+          <div class="top-actions">
+            <label class="search-wrap"><span>⌕</span><input id="global-search" type="search" placeholder="Search a topic..." aria-label="Search topics" /><kbd>⌘ K</kbd></label>
+            <button id="theme-toggle" class="icon-button" aria-label="Toggle dark mode" title="Toggle dark mode"><span id="theme-icon">☾</span></button>
+            <button class="user-avatar" aria-label="Your profile">M</button>
+          </div>
+        </header>
+        <div id="app-content" class="content"></div>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
